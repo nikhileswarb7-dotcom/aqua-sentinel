@@ -1,0 +1,18 @@
+# Models and weights (downloaded dynamically)
+models/
+
+# Generated alert snapshots
+alerts/*
+!alerts/.gitkeep
+
+# User ROI configuration
+config/pool_roi.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+.venv/
+venv/
+env/
